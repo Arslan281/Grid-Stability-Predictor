@@ -1,3 +1,10 @@
+---
+title: Grid Stability Predictor
+emoji: ⚡
+sdk: docker
+app_port: 7860
+---
+
 # Electrical Grid Stability Predictor
 
 A Flask web application that uses an Artificial Neural Network (ANN) to predict electrical grid stability.
